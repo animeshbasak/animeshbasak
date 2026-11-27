@@ -48,7 +48,7 @@ I own journeys end to end: React and TypeScript front ends on mobile web, deskto
   </picture>
 </a>
 
-Also building, not public yet: **Lakshya Hub** (résumé to tracked application, personal beta) and **Glass** (a Fire TV home screen with a Claude assistant, in daily use). Demos at [animeshbasak.com](https://animeshbasak.com/).
+Also building, not public yet: **Lakshya Hub** (résumé to tracked application, personal beta) and **Lumen** (an ad-free Fire TV home screen with a Claude assistant, in daily use). Demos at [animeshbasak.com](https://animeshbasak.com/).
 
 ## Experience
 
