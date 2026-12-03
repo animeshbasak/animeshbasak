@@ -1,7 +1,7 @@
 <!--
   Animesh Basak · GitHub profile
   Lead Frontend Engineer · BFF · AI-native delivery
-  Updated: November 2026
+  Updated: December 2026
 -->
 
 <p align="center">
@@ -48,7 +48,18 @@ I own journeys end to end: React and TypeScript front ends on mobile web, deskto
   </picture>
 </a>
 
-Also building, not public yet: **Lakshya Hub** (résumé to tracked application, personal beta) and **Lumen** (an ad-free Fire TV home screen with a Claude assistant, in daily use). Demos at [animeshbasak.com](https://animeshbasak.com/).
+## Building now
+
+Not public yet. Demos and exact status at [animeshbasak.com](https://animeshbasak.com/).
+
+- **insaneFit** · private, offline fitness, food and run app · beta build on my iPhone · [insanefit.in](https://insanefit.in)
+- **Baaki** · see when you'll hit your AI limit, and what to do before it · free Mac menu-bar beta for Claude Code, in development
+- **ParchaPedia** · private, offline medical papers app for Indian families · in development
+- **Lakshya Hub** · résumé to tracked application · personal beta
+- **Lumen** · ad-free Fire TV home screen with a Claude assistant · in daily use
+- **Moolu** (working name) · private, offline debt-freedom coach · paused, pre-beta build done
+
+Latest note: [Shipping Alone with AI Agents: The Gates I Keep](https://animeshbasak.com/blog/shipping-alone-with-ai-agents)
 
 ## Experience
 
